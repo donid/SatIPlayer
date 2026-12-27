@@ -1,0 +1,150 @@
+[
+  {
+    "Name": "1. Das Erste HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11494\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5100,5101,5102,5104"
+  },
+  {
+    "Name": "2. ZDF HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11362\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,6100,6110,6120,6130"
+  },
+  {
+    "Name": "14. SWR HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11494\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5121,5122,5120,5124"
+  },
+  {
+    "Name": "3. RTL Television",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12188\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,163,104,44,105"
+  },
+  {
+    "Name": "4. Sat.1",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,255,256,96,32"
+  },
+  {
+    "Name": "6. Pro Sieben",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,97,511,512,33"
+  },
+  {
+    "Name": "5. RTL 2",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12188\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,166,128,46,68"
+  },
+  {
+    "Name": "8. Kabel Eins",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,767,768,98,34"
+  },
+  {
+    "Name": "7. Vox",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12188\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,167,136,47,71"
+  },
+  {
+    "Name": "80. VOXup",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12226\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,600,601,602"
+  },
+  {
+    "Name": "231. SuperRTL",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12188\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,165,120,45,65"
+  },
+  {
+    "Name": "Nick/Comedy Central\u002B1",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11973\u0026pol=v\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,420,4101,4102,4103"
+  },
+  {
+    "Name": "35. Comedy Central",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11973\u0026pol=v\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,416,4061,4062,8190"
+  },
+  {
+    "Name": "233. Disney Channel",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12460\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,115,2047,2048"
+  },
+  {
+    "Name": "31. Tele 5",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12480\u0026pol=v\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,99,1535,1536"
+  },
+  {
+    "Name": "28. RTL Nitro",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12188\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,173,146,53,84"
+  },
+  {
+    "Name": "30. Pro7 MAXX",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,101,1535,1536"
+  },
+  {
+    "Name": "33. DMAX",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12480\u0026pol=v\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,3327,3328,108,44"
+  },
+  {
+    "Name": "ONE HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11053\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=off\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5410,5411,5412"
+  },
+  {
+    "Name": "2012. ONE HD FK",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11053\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=off\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5410,5411,5412,5413,5416,5417"
+  },
+  {
+    "Name": "ZDFinfo HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11347\u0026pol=v\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,6700,6710,6720,6730"
+  },
+  {
+    "Name": "zdf_neo HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11362\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,6300,6310,6320,6330"
+  },
+  {
+    "Name": "Sixx",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,38,102,1791,1792"
+  },
+  {
+    "Name": "29. Sat 1 Gold",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,1279,1280,100,36"
+  },
+  {
+    "Name": "SR Fernsehen HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11053\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=off\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5430,5431,5432,5433,5434,5436,5437"
+  },
+  {
+    "Name": "19. 3sat HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11347\u0026pol=v\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,6500,6510,6520,6530"
+  },
+  {
+    "Name": "18. arte HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11494\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5110,5111,5112,5113"
+  },
+  {
+    "Name": "16. MDR HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=10891\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5330,5331,5332,5334"
+  },
+  {
+    "Name": "17. rbb Berlin HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=10891\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5310,5311,5312,5314"
+  },
+  {
+    "Name": "12. HR HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=10891\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5350,5351,5352,5354"
+  },
+  {
+    "Name": "13. NDR HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11583\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5221,5222,5240,5224"
+  },
+  {
+    "Name": "11. BR HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11583\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5201,5202,5210,5204"
+  },
+  {
+    "Name": "WDR HD Koeln",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11523\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=off\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,100,101,102,103,104,106,107"
+  },
+  {
+    "Name": "20. Phoenix",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11583\u0026pol=h\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,5260,5261,5262"
+  },
+  {
+    "Name": "251. SPORT1 HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12480\u0026pol=v\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=27500\u0026fec=34\u0026pids=0,17,18,1023,1024,103,39"
+  },
+  {
+    "Name": "230. KIKA HD",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=11347\u0026pol=v\u0026ro=0.35\u0026msys=dvbs2\u0026mtype=8psk\u0026plts=on\u0026sr=22000\u0026fec=23\u0026pids=0,17,18,6600,6610,6620,6630"
+  },
+  {
+    "Name": "2006. Kabel Eins Doku",
+    "Url": "rtsp://sat.ip/?src=1\u0026freq=12545\u0026pol=h\u0026ro=0.35\u0026msys=dvbs\u0026mtype=qpsk\u0026plts=off\u0026sr=22000\u0026fec=56\u0026pids=0,17,18,2559,2560,105,41"
+  }
+]
