@@ -1,0 +1,107 @@
+@page "/"
+@implements IDisposable
+
+<PageTitle>SAT&gt;IP Recording Scheduler</PageTitle>
+
+<div class="layout">
+    <aside class="form-panel">
+        <div class="form-grid">
+            <RadzenLabel Text="Title:" Component="title" />
+            <RadzenTextBox Name="title" @bind-Value="_draft.Title" @bind-Value:after="Refresh" Immediate="true" />
+
+            <RadzenLabel Text="Channel:" Component="channel" />
+            <RadzenDropDown Name="channel" TValue="string" Data="@ChannelMapping.Options"
+                            TextProperty="@nameof(ChannelOption.Display)" ValueProperty="@nameof(ChannelOption.RecordingChannel)"
+                            AllowFiltering="true" FilterCaseSensitivity="FilterCaseSensitivity.CaseInsensitive"
+                            @bind-Value="_draft.RecordingChannel" @bind-Value:after="Refresh" Placeholder="Select channel" />
+
+            <RadzenLabel Text="Start:" Component="start" />
+            <div class="inline-fields time-stepper" data-step-field="start" data-step-keys>
+                <RadzenDatePicker Name="start" TValue="DateTime" Value="@_draft.Start" ValueChanged="@OnStartChanged"
+                                  ShowTime="true" ShowTimeOkButton="false" HourFormat="24" DateFormat="dd.MM.yyyy HH:mm" MinutesStep="5" />
+                <div class="spin-buttons">
+                    <button type="button" class="spin-button" @onclick="@(() => StepStart(1))" title="@StepTitle("later", "↑")"><RadzenIcon Icon="expand_less" /></button>
+                    <button type="button" class="spin-button" @onclick="@(() => StepStart(-1))" title="@StepTitle("earlier", "↓")"><RadzenIcon Icon="expand_more" /></button>
+                </div>
+            </div>
+
+            <RadzenLabel Text="End:" Component="end" />
+            <div class="inline-fields time-stepper" data-step-field="end" data-step-keys>
+                <RadzenDatePicker Name="end" TValue="DateTime" Value="@_draft.End" ValueChanged="@OnEndChanged"
+                                  ShowTime="true" ShowTimeOkButton="false" HourFormat="24" DateFormat="dd.MM.yyyy HH:mm" MinutesStep="5" />
+                <div class="spin-buttons">
+                    <button type="button" class="spin-button" @onclick="@(() => StepEnd(1))" title="@StepTitle("later", "↑")"><RadzenIcon Icon="expand_less" /></button>
+                    <button type="button" class="spin-button" @onclick="@(() => StepEnd(-1))" title="@StepTitle("earlier", "↓")"><RadzenIcon Icon="expand_more" /></button>
+                </div>
+            </div>
+
+            <RadzenLabel Text="Duration:" Component="duration" />
+            <div class="inline-fields">
+                <RadzenNumeric Name="duration" data-step-field="duration" TValue="int" Value="@_draft.ProgramDurationMinutes" ValueChanged="@OnDurationChanged" Min="1" Max="@cMaxDurationMinutes" />
+                <RadzenTextBox @key="_durationTextKey" Name="durationText" Value="@DurationText" Change="@OnDurationTextChanged" Placeholder="hh:mm" class="duration-text" title="Duration as hh:mm" />
+                <span class="recording-total" title="Total recording time incl. safety margins">Σ @_draft.RecordingMinutes min</span>
+            </div>
+
+            <RadzenLabel Text="Safety margin:" Component="marginStart" />
+            <div class="inline-fields margin-fields">
+                <RadzenLabel Text="start" Component="marginStart" class="sub-label" />
+                <RadzenNumeric Name="marginStart" data-step-field="marginStart" TValue="int" Value="@_draft.MarginStartMinutes" ValueChanged="@OnMarginStartChanged" Min="0" Max="@cMaxMarginMinutes" />
+                <RadzenLabel Text="end" Component="marginEnd" class="sub-label" />
+                <RadzenNumeric Name="marginEnd" data-step-field="marginEnd" TValue="int" Value="@_draft.MarginEndMinutes" ValueChanged="@OnMarginEndChanged" Min="0" Max="@cMaxMarginMinutes" />
+            </div>
+
+            <RadzenLabel Text="File name:" Component="filename" />
+            <RadzenTextBox Name="filename" Value="@_outFileName" ReadOnly="true" />
+
+            <RadzenLabel Text="Profile:" Component="outputProfile" />
+            <div class="profile-box">
+                <RadzenAutoComplete Name="outputProfile" Data="@_profileSuggestions" LoadData="@OnProfileLoadData"
+                                    OpenOnFocus="true" MinLength="0" FilterDelay="150"
+                                    @bind-Value="_draft.OutputProfile" @bind-Value:after="Refresh"
+                                    Placeholder="Select or type a profile" title="Output profile: pick from the list or type your own" />
+                <div class="rz-dropdown-trigger profile-trigger" title="Show all profiles"
+                     @onmousedown:preventDefault="true" @onclick="ShowAllProfilesAsync">
+                    <span class="rzi rzi-chevron-down"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="create-row">
+            <RadzenButton Text="Create Task" Icon="fiber_manual_record" ButtonStyle="ButtonStyle.Primary"
+                          Disabled="@(HasBlockingWarnings || _isBusy)" IsBusy="@_isBusy" BusyText="Creating…"
+                          Click="@CreateTaskAsync" />
+            <span class="app-version">v@(cAppVersion)</span>
+        </div>
+
+        <RadzenDatePicker TValue="DateTime" Inline="true" Value="@_schedulerDate" ValueChanged="@OnCalendarChanged"
+                          ShowCalendarWeek="true" class="nav-calendar" />
+
+        @if (_warnings.Count == 0)
+        {
+            <div class="no-warnings">No Warnings.</div>
+        }
+        else
+        {
+            <ul class="warnings">
+                @foreach (RecordingWarning warning in _warnings)
+                {
+                    <li class="@(warning.IsBlocking ? "warning-blocking" : "warning-info")">@warning.Text</li>
+                }
+            </ul>
+        }
+    </aside>
+
+    <section class="scheduler-panel">
+        <RadzenScheduler @ref="_scheduler" TItem="SchedulerItem" Data="@_items"
+                         StartProperty="@nameof(SchedulerItem.Start)" EndProperty="@nameof(SchedulerItem.End)"
+                         TextProperty="@nameof(SchedulerItem.Text)"
+                         Date="@_schedulerDate" SelectedIndex="0"
+                         SlotSelect="@OnSlotSelect" AppointmentSelect="@OnAppointmentSelectAsync"
+                         AppointmentRender="@OnAppointmentRender" SlotRender="@OnSlotRender"
+                         class="scheduler">
+            <RadzenWeekView StartTime="TimeSpan.Zero" EndTime="TimeSpan.FromHours(24)" TimeFormat="HH:mm" HeaderFormat="ddd, dd. MMM" />
+            <RadzenDayView StartTime="TimeSpan.Zero" EndTime="TimeSpan.FromHours(24)" TimeFormat="HH:mm" />
+            <RadzenMonthView />
+        </RadzenScheduler>
+    </section>
+</div>

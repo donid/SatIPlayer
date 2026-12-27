@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <RadzenTheme Theme="standard" />
+    <link rel="stylesheet" href="@Assets["app.css"]" />
+    <ImportMap />
+    <title>SAT&gt;IP Recording Scheduler</title>
+    <HeadOutlet @rendermode="InteractiveServerNoPrerender" />
+</head>
+
+<body>
+    <Routes @rendermode="InteractiveServerNoPrerender" />
+    <script src="@Assets["_content/Radzen.Blazor/Radzen.Blazor.js"]"></script>
+    <script src="@Assets["app.js"]"></script>
+    <script src="@Assets["_framework/blazor.web.js"]"></script>
+</body>
+
+</html>
+
+@code {
+    private static readonly IComponentRenderMode InteractiveServerNoPrerender = new InteractiveServerRenderMode(prerender: false);
+}

@@ -20,6 +20,14 @@ SatIPlayer uses an existing VLC installation, which must be located in the defau
 
 Testet with VLC 3.0.8, 3.0.10, 3.0.17.4
 
+## New Tools focused on Linux
+
+I tried tvheadend, but I found it too complicated to setup, use and maintain -
+especially since I only need Sat>IP recording.
+
+- [SatIpLinuxRecordingHelper](.\src\SatIpLinuxRecordingHelper\readme.md)
+- [SatIpRecordingScheduler](.\src\SatIpLinuxRecordingScheduler\README.md)
+
 ## New Tool: SatIpUrlGenerator
 
 This Tool can generate Sat>IP URLs for use in the .m3u playlist files or with the "Media / Open Network Stream"-feature of VLC. The input data can be taken from *<www.satindex.de>* or *<www.digitalfernsehen.de/sat-frequenzen>*

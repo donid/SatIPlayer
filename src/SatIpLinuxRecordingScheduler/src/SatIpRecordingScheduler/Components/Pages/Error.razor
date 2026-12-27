@@ -1,0 +1,21 @@
+@page "/Error"
+@using System.Diagnostics
+
+<h1 class="text-danger">Error.</h1>
+<p>An error occurred while processing your request.</p>
+@if (!string.IsNullOrEmpty(_requestId))
+{
+    <p><strong>Request ID:</strong> <code>@_requestId</code></p>
+}
+
+@code {
+    [CascadingParameter]
+    private HttpContext? HttpContext { get; set; }
+
+    private string? _requestId;
+
+    protected override void OnInitialized()
+    {
+        _requestId = Activity.Current?.Id ?? HttpContext?.TraceIdentifier;
+    }
+}

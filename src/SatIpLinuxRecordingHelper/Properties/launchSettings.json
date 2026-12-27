@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "SatIpLinuxRecordingHelper": {
+      "commandName": "Project",
+      "commandLineArgs": "\"6. Pro Sieben\" \"2026-12-22 15:45:00\" 5 \"pro7test.mpg\" mp4_h264_crf_40percent"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

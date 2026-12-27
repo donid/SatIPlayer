@@ -23,11 +23,11 @@ namespace SatIpRecorder
 
 		public static void Main(string[] args)
 		{
-			Console.WriteLine($"SatIpRecorder V1.0.2");
+			Console.WriteLine($"SatIpRecorder V1.0.3");
 
 			if (args.Length < 3)
 			{
-				Console.WriteLine("Usage: SatIpRecorder M3U_ChannelNumber RecordingTimeInMinutes Filename");
+				Console.WriteLine("Usage: SatIpRecorder M3U_ChannelName RecordingTimeInMinutes Filename");
 				return;
 			}
 

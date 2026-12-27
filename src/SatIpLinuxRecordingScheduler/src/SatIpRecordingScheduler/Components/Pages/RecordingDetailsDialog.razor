@@ -1,0 +1,21 @@
+@inject DialogService DialogService
+
+<RadzenStack Gap="0.75rem">
+    <div class="details-grid">
+        <span>Channel:</span><strong>@Recording.ChannelName</strong>
+        <span>File:</span><strong>@Recording.OutFileName</strong>
+        <span>Start:</span><span>@Recording.Start.ToString("ddd, dd.MM.yyyy HH:mm")</span>
+        <span>End:</span><span>@Recording.End.ToString("ddd, dd.MM.yyyy HH:mm")</span>
+        <span>Duration:</span><span>@((int)Recording.Duration.TotalMinutes) min (incl. safety margins)</span>
+        <span>Params file:</span><span class="details-path">@Recording.ParamsFilePath</span>
+    </div>
+    <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.End" Gap="0.5rem">
+        <RadzenButton Text="Delete" Icon="delete" ButtonStyle="ButtonStyle.Danger" Click="@(() => DialogService.Close(true))" />
+        <RadzenButton Text="Close" ButtonStyle="ButtonStyle.Light" Click="@(() => DialogService.Close(false))" />
+    </RadzenStack>
+</RadzenStack>
+
+@code {
+    [Parameter, EditorRequired]
+    public ScheduledRecording Recording { get; set; } = default!;
+}

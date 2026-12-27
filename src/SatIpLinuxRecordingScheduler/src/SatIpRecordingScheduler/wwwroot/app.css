@@ -1,0 +1,204 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    background: #f3f3f3;
+}
+
+.app-main {
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 8px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 336px 1fr;
+    gap: 8px;
+    height: 100%;
+}
+
+.form-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-gutter: stable;
+    padding: 4px;
+}
+
+.form-panel > * {
+    flex-shrink: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 8px;
+    align-items: center;
+}
+
+.form-grid .rz-textbox,
+.form-grid .rz-dropdown,
+.form-grid .rz-datepicker,
+.form-grid .rz-autocomplete {
+    width: 100%;
+}
+
+.inline-fields {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.inline-fields .rz-numeric {
+    flex: 0 0 72px;
+    width: 72px;
+}
+
+.margin-fields {
+    align-items: center;
+}
+
+.margin-fields .rz-numeric {
+    flex: 0 0 64px;
+    width: 64px;
+}
+
+.sub-label {
+    font-size: 12px;
+    color: #555;
+}
+
+.form-grid .duration-text {
+    flex: 0 0 62px;
+    width: 62px;
+    text-align: center;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.recording-total {
+    white-space: nowrap;
+    font-size: 12px;
+    color: #555;
+}
+
+.create-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.app-version {
+    font-size: 12px;
+    color: #777;
+}
+
+.nav-calendar {
+    align-self: stretch;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden !important;
+}
+
+.no-warnings {
+    margin: 0;
+    color: #2e7d32;
+}
+
+.warnings {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.warning-blocking {
+    color: #c00000;
+    font-weight: 600;
+}
+
+.warning-info {
+    color: #a05a00;
+}
+
+.scheduler-panel {
+    background: #fff;
+    border: 1px solid #c8c8c8;
+    min-height: 0;
+}
+
+.scheduler {
+    height: 100%;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 12px;
+}
+
+.details-path {
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    word-break: break-all;
+}
+
+.time-stepper .rz-datepicker {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Stacked up/down buttons like the spinner of RadzenNumeric, as high as the date field. */
+.time-stepper {
+    gap: 2px;
+}
+
+.spin-buttons {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    flex: 0 0 20px;
+    gap: 1px;
+}
+
+.spin-button {
+    flex: 1 1 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    min-height: 0;
+    border: none;
+    border-radius: 3px;
+    background-color: var(--rz-numeric-button-background-color, var(--rz-base-200));
+    color: var(--rz-numeric-button-color, var(--rz-text-color));
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.spin-button:hover {
+    background-color: var(--rz-base-300);
+}
+
+.spin-button .rzi {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Profile box: free-text autocomplete with a dropdown arrow like RadzenDropDown. */
+.profile-box {
+    position: relative;
+}
+
+.profile-box .rz-autocomplete-input {
+    padding-inline-end: 28px;
+}
+
+.profile-trigger {
+    cursor: pointer;
+    color: var(--rz-input-placeholder-color, #666);
+}

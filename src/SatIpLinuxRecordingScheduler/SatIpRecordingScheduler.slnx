@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SatIpRecordingScheduler/SatIpRecordingScheduler.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SatIpRecordingScheduler.Tests/SatIpRecordingScheduler.Tests.csproj" />
+  </Folder>
+</Solution>

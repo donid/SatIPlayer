@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# 17
-VisualStudioVersion = 17.2.32526.322
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatIPlayer", "SatIPlayer\SatIPlayer.csproj", "{ADBA63F5-E1E4-476E-9EA2-8E159ACD542F}"
 EndProject
@@ -10,6 +10,12 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SatIpRecorder", "SatIpRecorder\SatIpRecorder.csproj", "{2FEE0F8E-364A-4E96-B93A-6A83DAD94734}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatIPlayer.Common", "SatIPlayer.Common\SatIPlayer.Common.csproj", "{316024EB-FFB3-4773-9307-A2E0C6104FBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatIpLinuxRecordingHelper", "SatIpLinuxRecordingHelper\SatIpLinuxRecordingHelper.csproj", "{DC74113B-59AD-4D2E-ABFE-DE91C7F00808}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatIpRecordingScheduler", "SatIpLinuxRecordingScheduler\src\SatIpRecordingScheduler\SatIpRecordingScheduler.csproj", "{E8519FE8-0329-31D1-4A48-C04FC5C8DDFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatIpRecordingScheduler.Tests", "SatIpLinuxRecordingScheduler\tests\SatIpRecordingScheduler.Tests\SatIpRecordingScheduler.Tests.csproj", "{2A6F15C8-9AB8-16C3-EC99-DADAD48BED58}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +39,18 @@ Global
 		{316024EB-FFB3-4773-9307-A2E0C6104FBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{316024EB-FFB3-4773-9307-A2E0C6104FBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{316024EB-FFB3-4773-9307-A2E0C6104FBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC74113B-59AD-4D2E-ABFE-DE91C7F00808}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC74113B-59AD-4D2E-ABFE-DE91C7F00808}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC74113B-59AD-4D2E-ABFE-DE91C7F00808}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC74113B-59AD-4D2E-ABFE-DE91C7F00808}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8519FE8-0329-31D1-4A48-C04FC5C8DDFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8519FE8-0329-31D1-4A48-C04FC5C8DDFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8519FE8-0329-31D1-4A48-C04FC5C8DDFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8519FE8-0329-31D1-4A48-C04FC5C8DDFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A6F15C8-9AB8-16C3-EC99-DADAD48BED58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A6F15C8-9AB8-16C3-EC99-DADAD48BED58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A6F15C8-9AB8-16C3-EC99-DADAD48BED58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A6F15C8-9AB8-16C3-EC99-DADAD48BED58}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

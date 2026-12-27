@@ -1,0 +1,29 @@
+# Install:
+#   dotnet publish src/SatIpRecordingScheduler -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -o publish
+#   copy the WHOLE publish folder (executable, wwwroot/, *.staticwebassets.endpoints.json, appsettings.json)
+#   to /opt/satip-recording-scheduler and chmod +x /opt/satip-recording-scheduler/SatIpRecordingScheduler
+#   sudo cp deploy/satip-recording-scheduler.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now satip-recording-scheduler
+[Unit]
+Description=SAT>IP Recording Schedule Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+WorkingDirectory=/opt/satip-recording-scheduler
+ExecStart=/opt/satip-recording-scheduler/SatIpRecordingScheduler
+# Framework-dependent publish instead: ExecStart=/usr/bin/dotnet /opt/satip-recording-scheduler/SatIpRecordingScheduler.dll
+Restart=on-failure
+RestartSec=5
+# Run as the user that owns SatIpLinuxRecordingHelper and /tmp/SatIpLinuxRecordingHelper/.
+# PrivateTmp must stay off so the params files in /tmp are visible.
+User=satip
+Environment=ASPNETCORE_ENVIRONMENT=Production
+Environment=DOTNET_NOLOGO=1
+# Override settings without editing appsettings.json, e.g.:
+# Environment=HelperPath=/opt/satip-recording-helper/SatIpLinuxRecordingHelper
+# Environment=Urls=http://0.0.0.0:5080
+
+[Install]
+WantedBy=multi-user.target
