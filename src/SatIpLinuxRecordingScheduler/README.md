@@ -11,6 +11,12 @@ The app does not record anything itself:
   The view refreshes automatically when files change.
 - Clicking a scheduled recording opens its details; **Delete** removes its params file.
 
+```
+# Preparation:
+# open firewall port, if ufw is enabled:
+sudo ufw allow in 5080/tcp comment 'SatIpRecordingScheduler'
+```
+
 ## Pre-filling the form from the URL
 
 Query parameters only set the starting values of the new-task form. Nothing is created until **Create Task** is pressed.

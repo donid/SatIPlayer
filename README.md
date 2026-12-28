@@ -25,8 +25,8 @@ Testet with VLC 3.0.8, 3.0.10, 3.0.17.4
 I tried tvheadend, but I found it too complicated to setup, use and maintain -
 especially since I only need Sat>IP recording.
 
-- [SatIpLinuxRecordingHelper](.\src\SatIpLinuxRecordingHelper\readme.md)
-- [SatIpRecordingScheduler](.\src\SatIpLinuxRecordingScheduler\README.md)
+- [SatIpLinuxRecordingHelper](./src/SatIpLinuxRecordingHelper/readme.md)
+- [SatIpRecordingScheduler](./src/SatIpLinuxRecordingScheduler/README.md)
 
 ## New Tool: SatIpUrlGenerator
 

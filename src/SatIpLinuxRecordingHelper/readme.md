@@ -3,7 +3,20 @@
 This small tool was created to make Sat>IP recordings with VLC easier on Linux.
 
 ```
-Usage: SatIpLinuxRecordingHelper M3U_ChannelName RecordingStartDateTime RecordingTimeInMinutes Filename [OutputProfileId]
+# Preparation:
+# Install 'at' task scheduling tool, if it is missing:
+sudo apt install at
+# open firewall ports, if ufw is enabled:
+sudo ufw allow 554/tcp comment 'RTSP SAT>IP for VLC'
+sudo ufw allow in 9000:9511/udp comment 'SAT>IP for VLC'
+```
+
+```
+Usage:
+SatIpLinuxRecordingHelper M3U_ChannelName RecordingStartDateTime RecordingTimeInMinutes Filename [OutputProfileId]
+
+Example:
+./SatIpLinuxRecordingHelper "6. Pro Sieben" "2026-12-22 19:21" 45 "pro7test.mp4" mp4_h264_crf_40percent
 ```
 
 It just creates a task with the Linux 'at' tool, which starts the script
